@@ -138,8 +138,8 @@ h2 em{font-weight:400;letter-spacing:-.02em;color:var(--blue)} .dark h2 em{color
 .c-jalana .w{z-index:3;left:5cqw;top:6cqw;font:400 italic 15cqw/1 var(--serif);letter-spacing:-.02em}
 .c-jalana .chip{left:5cqw;bottom:5cqw}
 .c-abhitek{--bg:#F6C61A;color:#151203}
-.c-abhitek img:nth-child(1){width:62cqw;aspect-ratio:1520/1080;left:5cqw;top:10cqw;transform:rotate(-3deg)}
-.c-abhitek img:nth-child(2){width:21cqw;aspect-ratio:738/1600;right:7cqw;top:6cqw;border-radius:2.6cqw;border:.7cqw solid #151203;transform:rotate(5deg)}
+.c-abhitek img:nth-child(1){width:62cqw;aspect-ratio:16/10;left:5cqw;top:10cqw;transform:rotate(-3deg)}
+.c-abhitek img:nth-child(2){width:21cqw;aspect-ratio:603/1223;right:7cqw;top:6cqw;border-radius:2.6cqw;border:.7cqw solid #151203;transform:rotate(5deg)}
 .c-abhitek .chip{left:5cqw;bottom:4.5cqw;background:#151203;color:#F6C61A}
 .c-muaraapp{--bg:radial-gradient(circle at 50% 55%,#6B3BFF,#1A0B4A 70%)}
 .c-muaraapp .ring{position:absolute;left:50%;top:55%;border:1px solid rgba(255,255,255,.22);border-radius:50%;transform:translate(-50%,-50%)}

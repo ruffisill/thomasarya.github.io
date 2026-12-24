@@ -11,13 +11,13 @@ window.TA = (() => {
     simako: (p) => `${img('simako-3', p.name + ' screen, staging data')}${img('simako-4', p.name + ' screen, staging data')}${img('simako-2', p.name + ' dashboard')}<span class="chip glass">14 museums, one record</span>`,
     avp: (p) => `${img('avp-4', 'DIANA household analytics, redrawn with sample data')}${img('avp-5', 'ENOM ticket handling, redrawn with sample data')}${img('avp-2', p.name + ' redrawn coverage map, sample data')}<span class="w">18%</span><span class="chip glass lock">Redrawn · sample data</span>`,
     jalana: (p) => `<span class="w">Jalana</span>${img('jal-2', p.name + ' app screen')}${img('jal-5', p.name + ' app screen')}${img('jal-3', p.name + ' app screen')}${img('jal-1', p.name + ' app home screen')}<span class="chip glass">Stamps, cards and badges</span>`,
-    abhitek: (p) => `${img('abhitek-1', p.name + ' web console')}${img('abhitek-3', p.name + ' phone app')}<span class="chip">Office console + field app</span>`,
+    abhitek: (p) => `${img('abhitek-1', p.name + ' website')}${img('abhitek-3', p.name + ' phone app')}<span class="chip">Website, office panel and field app</span>`,
     muaraapp: (p) => `${[92, 72, 52].map((s) => `<i class="ring" style="width:${s}cqw;height:${s}cqw"></i>`).join('')}${img('muaraapp-d1', p.name + ' Stegodon in AR on iPad')}${img('muaraapp-d4', p.name + ' hunting module screen')}`,
     repatriasi: (p) => `${img('sunting-1', 'Pameran Sunting at Museum Nasional')}${img('nyala-1', 'Pameran NYALA at Galeri Nasional')}${img('repatriasi-1', p.name + ' kiosks and games')}<span class="w">Repatriasi</span>`,
     vinfast: (p) => `<span class="w">VF3<br>in AR</span><img src="media/vinfast-hero.webp" alt="VinFast VF3 launch, video still" loading="lazy">${img('vinfast-4', p.name + ' configurator screen')}<div class="sw">${['#F2C230', '#E94B3C', '#2F6BFF', '#1FA97A', '#F4F4F4', '#111'].map((c) => `<i style="background:${c}"></i>`).join('')}</div>`,
     albarsha: (p) => `<div class="flow"><span class="chip glass">Work</span><span class="chip glass">Capabilities</span><span class="chip glass">Network</span></div>${img('albarsha-2', p.name + ' site page')}${img('albarsha-1', p.name + ' home page')}`,
     taker: (p) => `${img('taker-1', p.name + ' product page with the 3D bag')}${img('taker-6', p.name + ' product page on a phone')}<span class="chip">One bag, a fabric per print</span>`,
-    casay: (p) => `${img('casay-1', p.name + ' 3D rebar section')}${img('casay-5', p.name + ' home on a phone')}<span class="chip">A frame that builds as you scroll</span>`,
+    casay: (p) => `${img('casay-1', p.name + ' 3D joglo pavilion')}${img('casay-5', p.name + ' home on a phone')}<span class="chip">A joglo that goes up as you scroll</span>`,
     tiffani: (p) => `${img('tiff-1', p.name + ' hero with the window scene')}${img('tiff-6', p.name + ' hero on a phone')}<span class="chip">English and Indonesian</span>`,
     cribl: (p) => `<img src="media/cribl-hero.webp" alt="Cribl booth game, video still" loading="lazy">${img('cribl-1', p.name + ' game screen')}<span class="chip">5 letters · 10 tries · 2 minutes</span>`
   };
